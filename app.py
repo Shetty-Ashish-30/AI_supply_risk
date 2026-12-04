@@ -381,7 +381,7 @@ elif page == "AI Risk Checker":
 
         try:
             response = requests.post(
-                "http://127.0.0.1:8000/predict",
+                "https://ai-supply-chain-risk-predictor.onrender.com/predict",
                 json={"features": input_data}
             )
 
